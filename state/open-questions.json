@@ -33,7 +33,7 @@
       "url": "https://careers.geaerospace.com/global/en/job/R5030147/Finance-Intern-US-Summer-2027",
       "reason": "page-load-failed",
       "first_seen": "2026-08-17",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -89,7 +89,7 @@
       "firm_id": "nomura",
       "program_id": "nomura-explore-sophomore-2027",
       "track": "IB",
-      "title": "Explore Nomura Freshman & Sophomore Diversity Program (US) \u2014 live status/eligibility unclear",
+      "title": "Explore Nomura Freshman & Sophomore Diversity Program (US) — live status/eligibility unclear",
       "url": "https://www.nomura.com/careers/early-careers/insight-programs/",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
@@ -101,7 +101,7 @@
       "firm_id": "spacex",
       "program_id": "spacex-2027-ds-internship",
       "track": "DS",
-      "title": "SpaceX Summer 2027 Business Operations / Software Engineering Internship (Freshman/Sophomore) \u2014 no distinct DS/ML title found -- 2026-10-12: reconfirmed -- only 'Software Engineering' and 'Business Operations' internship tracks found for Summer/Spring 2027; still no distinct DS/ML-branded title. -- 2026-10-16: reconfirmed, still only SWE/BizOps tracks, no distinct DS/ML title. -- 2026-10-21: reconfirmed -- still only SWE/BizOps tracks, no distinct DS/ML title, no quotable grad-year line. -- 2026-11-09: reconfirmed, still only SWE/BizOps tracks, no distinct DS/ML title. -- 2026-11-18: reconfirmed, still only SWE/BizOps tracks, no distinct DS/ML title.",
+      "title": "SpaceX Summer 2027 Business Operations / Software Engineering Internship (Freshman/Sophomore) — no distinct DS/ML title found -- 2026-10-12: reconfirmed -- only 'Software Engineering' and 'Business Operations' internship tracks found for Summer/Spring 2027; still no distinct DS/ML-branded title. -- 2026-10-16: reconfirmed, still only SWE/BizOps tracks, no distinct DS/ML title. -- 2026-10-21: reconfirmed -- still only SWE/BizOps tracks, no distinct DS/ML title, no quotable grad-year line. -- 2026-11-09: reconfirmed, still only SWE/BizOps tracks, no distinct DS/ML title. -- 2026-11-18: reconfirmed, still only SWE/BizOps tracks, no distinct DS/ML title.",
       "url": "https://job-boards.greenhouse.io/spacex/jobs/8621740002",
       "reason": "title-body-mismatch",
       "first_seen": "2026-08-24",
@@ -113,7 +113,7 @@
       "firm_id": "google",
       "program_id": "google-2027-ds-internship",
       "track": "DS",
-      "title": "Google STEP Program \u2014 sophomore-eligible general CS pipeline, not DS-branded; live 2027 application link unconfirmed",
+      "title": "Google STEP Program — sophomore-eligible general CS pipeline, not DS-branded; live 2027 application link unconfirmed",
       "url": "https://buildyourfuture.withgoogle.com/programs/step",
       "reason": "title-body-mismatch",
       "first_seen": "2026-08-24",
@@ -129,7 +129,7 @@
       "url": "https://corporate.exxonmobil.com/careers/internship-opportunities",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -137,7 +137,7 @@
       "firm_id": "exxonmobil",
       "program_id": "exxonmobil-2027-ds-internship",
       "track": "DS",
-      "title": "ExxonMobil internship hub \u2014 Data Science listed as an eligible field, no distinct DS posting/eligibility line found -- 2026-10-12: still no distinct Data Science-titled posting found; Data Analytics is mentioned only in passing on the generic internship-opportunities page. -- 2026-10-16: still no distinct Summer-2027 DS posting found. -- 2026-10-21: still no distinct Summer-2027 US DS posting found; only a closed UK placement located. -- 2026-11-09: still no distinct Summer-2027 US DS posting found. -- 2026-11-13: a US 'Trading Fusion' team (data engineering/data science/visualization) was located, but its stated eligibility is 'open to students graduating in 2026/2027 or having graduated within the last three years' -- would exclude our 2029 grad, but this is a search-summary paraphrase, not a verbatim primary-page quote (corporate.exxonmobil.com unreachable this session). Still no distinct, confirmed Summer-2027 US DS posting with a verified eligibility line. -- 2026-11-18: still no distinct Summer-2027 US DS posting found; only full-time roles and non-US internships located.",
+      "title": "ExxonMobil internship hub — Data Science listed as an eligible field, no distinct DS posting/eligibility line found -- 2026-10-12: still no distinct Data Science-titled posting found; Data Analytics is mentioned only in passing on the generic internship-opportunities page. -- 2026-10-16: still no distinct Summer-2027 DS posting found. -- 2026-10-21: still no distinct Summer-2027 US DS posting found; only a closed UK placement located. -- 2026-11-09: still no distinct Summer-2027 US DS posting found. -- 2026-11-13: a US 'Trading Fusion' team (data engineering/data science/visualization) was located, but its stated eligibility is 'open to students graduating in 2026/2027 or having graduated within the last three years' -- would exclude our 2029 grad, but this is a search-summary paraphrase, not a verbatim primary-page quote (corporate.exxonmobil.com unreachable this session). Still no distinct, confirmed Summer-2027 US DS posting with a verified eligibility line. -- 2026-11-18: still no distinct Summer-2027 US DS posting found; only full-time roles and non-US internships located.",
       "url": "https://corporate.exxonmobil.com/careers/internship-opportunities",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
@@ -149,7 +149,7 @@
       "firm_id": "mastercard",
       "program_id": "mastercard-2027-cf-internship",
       "track": "CF",
-      "title": "Mastercard Summer 2027 campus internships \u2014 live rolling postings confirmed, no CF-specific quotable eligibility line found -- 2026-09-28: live req R-287632 located, still no verbatim eligibility quote. -- 2026-10-12: prior req R-287632 could not be relocated via search this round; no CF-specific eligibility text found. -- 2026-11-09: still no finance-specific req relocated this round.",
+      "title": "Mastercard Summer 2027 campus internships — live rolling postings confirmed, no CF-specific quotable eligibility line found -- 2026-09-28: live req R-287632 located, still no verbatim eligibility quote. -- 2026-10-12: prior req R-287632 could not be relocated via search this round; no CF-specific eligibility text found. -- 2026-11-09: still no finance-specific req relocated this round.",
       "url": "https://careers.mastercard.com/us/en/students",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
@@ -161,7 +161,7 @@
       "firm_id": "mastercard",
       "program_id": "mastercard-2027-ds-internship",
       "track": "DS",
-      "title": "Mastercard Summer 2027 campus internships \u2014 live rolling postings confirmed, no DS-specific quotable eligibility line found",
+      "title": "Mastercard Summer 2027 campus internships — live rolling postings confirmed, no DS-specific quotable eligibility line found",
       "url": "https://careers.mastercard.com/us/en/students",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
@@ -173,11 +173,11 @@
       "firm_id": "apple",
       "program_id": "apple-2027-ds-internship",
       "track": "DS",
-      "title": "Applied Data Solutions Program, Internships \u2013 Summer 2027 (Apple) -- 2026-09-28: found a distinct 'Machine Learning and Artificial Intelligence Undergrad Internships' posting with a promising grad-window signal (Dec2027-June2029, would include us); still unconfirmed verbatim (EGRESS_BLOCKED). -- 2026-10-12: jobs.apple.com unreachable again (network-wide outage); mirrors show only generic availability language for both ADSP and the ML/AI undergrad posting, no verbatim grad-window quote obtainable this round. -- 2026-11-09: jobs.apple.com still unreachable (ENOTFOUND); ML/AI undergrad posting remains labeled Summer 2026, no Summer-2027 verbatim quote obtained.",
+      "title": "Applied Data Solutions Program, Internships – Summer 2027 (Apple) -- 2026-09-28: found a distinct 'Machine Learning and Artificial Intelligence Undergrad Internships' posting with a promising grad-window signal (Dec2027-June2029, would include us); still unconfirmed verbatim (EGRESS_BLOCKED). -- 2026-10-12: jobs.apple.com unreachable again (network-wide outage); mirrors show only generic availability language for both ADSP and the ML/AI undergrad posting, no verbatim grad-window quote obtainable this round. -- 2026-11-09: jobs.apple.com still unreachable (ENOTFOUND); ML/AI undergrad posting remains labeled Summer 2026, no Summer-2027 verbatim quote obtained.",
       "url": "https://jobs.apple.com/en-us/details/200673612-0836/applied-data-solutions-program-internships-summer-2027",
       "reason": "eligibility-unreadable",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -185,7 +185,7 @@
       "firm_id": "nvidia",
       "program_id": "nvidia-2027-ds-internship",
       "track": "DS",
-      "title": "NVIDIA Ignite (freshman/sophomore pre-internship track) \u2014 strong eligibility fit but no live application link/status confirmed -- 2026-10-12: no 2027-cohort NVIDIA Ignite posting located yet (the 2026 cohort, which explicitly matched 'class of 2029 or class of 2028', ran Oct 6-19 2025 and is long closed). nvidia.com unreachable to check directly. -- 2026-11-23: Unconfirmed 3rd-party claim: NVIDIA Ignite's Summer 2027 window (eligible for Class of 2029 per that source) reportedly ran Oct 5-18 2026 and is now closed -- not verbatim-confirmed. If accurate, this cycle was missed; watch for the next (2028) cycle ~Oct 2027.",
+      "title": "NVIDIA Ignite (freshman/sophomore pre-internship track) — strong eligibility fit but no live application link/status confirmed -- 2026-10-12: no 2027-cohort NVIDIA Ignite posting located yet (the 2026 cohort, which explicitly matched 'class of 2029 or class of 2028', ran Oct 6-19 2025 and is long closed). nvidia.com unreachable to check directly. -- 2026-11-23: Unconfirmed 3rd-party claim: NVIDIA Ignite's Summer 2027 window (eligible for Class of 2029 per that source) reportedly ran Oct 5-18 2026 and is now closed -- not verbatim-confirmed. If accurate, this cycle was missed; watch for the next (2028) cycle ~Oct 2027.",
       "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
       "reason": "unverified-seen-posted",
       "first_seen": "2026-08-24",
@@ -197,7 +197,7 @@
       "firm_id": "jane-street",
       "program_id": "jane-street-2027-ds-internship",
       "track": "DS",
-      "title": "Jane Street JSIP (2nd-year-eligible) vs. main SWE/QT track (juniors only) \u2014 unclear fit / live status unconfirmed -- 2026-09-28: core internship still appears junior/Master's/PhD-only, with sophomores routed to separate pipeline programs (FTTP/FOCUS/WiSE/INSIGHT/JSIP). -- 2026-10-12: JSIP's own eligibility text ('undergraduate students in their first or second year at the time of applying') is a clean class-standing match, but a currently-open 2027-cycle application could not be confirmed (only a past Feb 2026 first-year deadline located); janestreet.com unreachable this round. -- 2026-11-09: JSIP's own 2027 cycle/deadline still unannounced; Jane Street's other 2027 programs (INSIGHT/WiSE/FTTP) have dated deadlines but aren't JSIP.",
+      "title": "Jane Street JSIP (2nd-year-eligible) vs. main SWE/QT track (juniors only) — unclear fit / live status unconfirmed -- 2026-09-28: core internship still appears junior/Master's/PhD-only, with sophomores routed to separate pipeline programs (FTTP/FOCUS/WiSE/INSIGHT/JSIP). -- 2026-10-12: JSIP's own eligibility text ('undergraduate students in their first or second year at the time of applying') is a clean class-standing match, but a currently-open 2027-cycle application could not be confirmed (only a past Feb 2026 first-year deadline located); janestreet.com unreachable this round. -- 2026-11-09: JSIP's own 2027 cycle/deadline still unannounced; Jane Street's other 2027 programs (INSIGHT/WiSE/FTTP) have dated deadlines but aren't JSIP.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/jsip/",
       "reason": "title-body-mismatch",
       "first_seen": "2026-08-24",
@@ -209,11 +209,11 @@
       "firm_id": "citadel",
       "program_id": "citadel-2027-ds-internship",
       "track": "DS",
-      "title": "Citadel Sector Data Scientist \u2013 2027 Intern (US) \u2014 no class-year eligibility line found -- 2026-10-12: reconfirmed -- posting lists eligible majors and 'currently pursuing a bachelor's degree' but still no class-year/graduation-date line. -- 2026-11-09: reconfirmed -- official listing still lists eligible majors but no class-year/graduation-date line.",
+      "title": "Citadel Sector Data Scientist – 2027 Intern (US) — no class-year eligibility line found -- 2026-10-12: reconfirmed -- posting lists eligible majors and 'currently pursuing a bachelor's degree' but still no class-year/graduation-date line. -- 2026-11-09: reconfirmed -- official listing still lists eligible majors but no class-year/graduation-date line.",
       "url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -221,7 +221,7 @@
       "firm_id": "houlihan-lokey",
       "program_id": "houlihan-lokey-rising-leaders-2027",
       "track": "IB",
-      "title": "Rising Leaders Diversity Program / Women's Insight Day \u2014 no live-application confirmation or eligibility text found -- 2026-10-12: no program actually named 'Rising Leaders' found anywhere on HL's site or in search; only 'Women's Insight Day' exists, next date unconfirmed (one third-party guide guesses late Oct 2026). -- 2026-11-02: no change -- no program literally named 'Rising Leaders' found; only 'Women's Insight Day' (2025 cycle deadline was Oct 20 2025, Class of 2028) exists under that branding. No live 2027/2029-eligible cycle found. -- 2026-11-09: no program literally named 'Rising Leaders' found at HL this round either (the only hit under that name belongs to the unrelated Aspen Strategy Group); program's existence itself is now in doubt -- flag for triage/possible retirement.",
+      "title": "Rising Leaders Diversity Program / Women's Insight Day — no live-application confirmation or eligibility text found -- 2026-10-12: no program actually named 'Rising Leaders' found anywhere on HL's site or in search; only 'Women's Insight Day' exists, next date unconfirmed (one third-party guide guesses late Oct 2026). -- 2026-11-02: no change -- no program literally named 'Rising Leaders' found; only 'Women's Insight Day' (2025 cycle deadline was Oct 20 2025, Class of 2028) exists under that branding. No live 2027/2029-eligible cycle found. -- 2026-11-09: no program literally named 'Rising Leaders' found at HL this round either (the only hit under that name belongs to the unrelated Aspen Strategy Group); program's existence itself is now in doubt -- flag for triage/possible retirement.",
       "url": "https://hl.com/careers/early-careers/",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
@@ -233,11 +233,11 @@
       "firm_id": "baird",
       "program_id": "baird-ascend-ib-2027",
       "track": "IB",
-      "title": "Ascend to Global Investment Banking \u2014 recurring Aug (Chicago) / Sept (Tysons Corner) open pattern, no live application link confirmed this pass -- 2026-10-12: bairdcareers.com unreachable; no confirmation of whether the 2026 Ascend (Chicago/Tysons Corner) session already ran or is still open for registration. -- 2026-11-02: no change -- no official 2027 Ascend application page found; a possibly-related 'Women In Banking Sophomore Internship' third-party listing describes October applications but link to Ascend unconfirmed. ibrecruiting@rwbaird.com available as direct contact. -- 2026-11-09: no official 2026/2027 Ascend posting found; Extern's unconfirmed 'Women In Banking Sophomore Internship, opens October' claim persists.",
+      "title": "Ascend to Global Investment Banking — recurring Aug (Chicago) / Sept (Tysons Corner) open pattern, no live application link confirmed this pass -- 2026-10-12: bairdcareers.com unreachable; no confirmation of whether the 2026 Ascend (Chicago/Tysons Corner) session already ran or is still open for registration. -- 2026-11-02: no change -- no official 2027 Ascend application page found; a possibly-related 'Women In Banking Sophomore Internship' third-party listing describes October applications but link to Ascend unconfirmed. ibrecruiting@rwbaird.com available as direct contact. -- 2026-11-09: no official 2026/2027 Ascend posting found; Extern's unconfirmed 'Women In Banking Sophomore Internship, opens October' claim persists. -- 2026-11-30: a third-party (Extern) guide now quotes 'sophomore women graduating December 2028 or spring 2029' (matches our Class of 2029) for a 'Women In Banking Sophomore Internship' possibly tied to Ascend. Still unconfirmed on bairdcareers.com's own page.",
       "url": "https://www.bairdcareers.com/internships/global-investment-banking-intern-program-us/",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -285,7 +285,7 @@
       "url": "https://www.masslifesciences.com/programs/datascienceinternshipchallenge/",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -297,7 +297,7 @@
       "url": "https://www.citadel.com/careers/programs-and-events/datathons/apply-womens-datathon/",
       "reason": "page-load-failed",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -317,7 +317,7 @@
       "firm_id": "fti-consulting",
       "program_id": null,
       "track": "CF",
-      "title": "2027 Intern \u2013 Corporate Finance",
+      "title": "2027 Intern – Corporate Finance",
       "url": "https://careers.rhsmith.umd.edu/jobs/fti-consulting-inc-2027-intern-corporate-finance/",
       "reason": "unverified-seen-posted",
       "first_seen": "2026-09-02",
@@ -381,7 +381,7 @@
       "url": "https://www.evercore.com/careers/students-graduates/students-graduates-u-s/",
       "reason": "page-load-failed",
       "first_seen": "2026-09-09",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -389,7 +389,7 @@
       "firm_id": "federal-reserve-bank-of-new-york",
       "program_id": "ny-fed-sophomore-career-exploration-2027",
       "track": "CF",
-      "title": "2027 Summer Intern - Sophomore Intern (multiple groups) \u2014 Federal Reserve Bank of New York, deadline Sept 28 2026 -- URGENT 2026-09-28: TWO independent searches this run converge on 'undergraduate sophomores' eligibility and an application deadline of TODAY (2026-09-28, 11:59pm ET); still EGRESS_BLOCKED so no verbatim primary-source confirmation obtained. -- RESOLVED 2026-10-12: newyorkfed.org confirms the 2027 cohort is CLOSED ('Applications for our summer 2026 sophomore internships have closed... check back in September 2026 for information on our 2027 program'); the 2027 cycle's own Sept 28 2026 deadline has passed. Watch for the next (2028) cycle around Sept 2027.",
+      "title": "2027 Summer Intern - Sophomore Intern (multiple groups) — Federal Reserve Bank of New York, deadline Sept 28 2026 -- URGENT 2026-09-28: TWO independent searches this run converge on 'undergraduate sophomores' eligibility and an application deadline of TODAY (2026-09-28, 11:59pm ET); still EGRESS_BLOCKED so no verbatim primary-source confirmation obtained. -- RESOLVED 2026-10-12: newyorkfed.org confirms the 2027 cohort is CLOSED ('Applications for our summer 2026 sophomore internships have closed... check back in September 2026 for information on our 2027 program'); the 2027 cycle's own Sept 28 2026 deadline has passed. Watch for the next (2028) cycle around Sept 2027.",
       "url": "https://zapply.jobs/jobs/d5693f3a-b565-4390-880e-b46887c8b181/",
       "reason": "page-load-failed",
       "first_seen": "2026-09-14",
@@ -401,7 +401,7 @@
       "firm_id": "amd",
       "program_id": null,
       "track": "DS",
-      "title": "2027 Undergrad Machine Learning (ML)/Artificial Intelligence (AI) intern/co-op \u2014 AMD -- 2026-10-12: reconfirmed live via surprise sweep, still no class-year eligibility text located (careers.amd.com unreachable this session).",
+      "title": "2027 Undergrad Machine Learning (ML)/Artificial Intelligence (AI) intern/co-op — AMD -- 2026-10-12: reconfirmed live via surprise sweep, still no class-year eligibility text located (careers.amd.com unreachable this session).",
       "url": "https://careers.amd.com/careers-home/jobs/90892?lang=en-us",
       "reason": "no-quotable-line",
       "first_seen": "2026-09-14",
@@ -461,11 +461,11 @@
       "firm_id": "perella-weinberg-partners",
       "program_id": "perella-weinberg-advisory-diversity-prep-2027",
       "track": "IB",
-      "title": "U.S. Perella Weinberg Advisory Prep Program -- live-looking requisition found on PWP's own careers portal, not previously logged -- 2026-10-12: the requisition (pwpcareers.tal.net, opp 787) could not be relocated via search or direct fetch this round either; still no verbatim eligibility text obtained. -- 2026-11-02: no change -- still only generic 'opens Jan-Feb' guidance found, no live posting or eligibility text for this cycle. -- 2026-11-09: no change -- still only generic 'opens Jan-Feb' guidance found, no live posting or eligibility text for this cycle.",
+      "title": "U.S. Perella Weinberg Advisory Prep Program -- live-looking requisition found on PWP's own careers portal, not previously logged -- 2026-10-12: the requisition (pwpcareers.tal.net, opp 787) could not be relocated via search or direct fetch this round either; still no verbatim eligibility text obtained. -- 2026-11-02: no change -- still only generic 'opens Jan-Feb' guidance found, no live posting or eligibility text for this cycle. -- 2026-11-09: no change -- still only generic 'opens Jan-Feb' guidance found, no live posting or eligibility text for this cycle. -- 2026-11-30: a third-party (Extern) guide now explicitly states this program's window closed Oct 25 2026 with quoted eligibility 'graduating December 2028 to June 2029' (matches our Class of 2029 exactly) -- if accurate, this was a MISSED applicable posting. Still unconfirmed on pwpartners.com's own page.",
       "url": "https://pwpcareers.tal.net/vx/mobile-1/appcentre-pwpext/brand-4/candidate/so/pm/1/pl/1/opp/787-U-S-Perella-Weinberg-Advisory-Prep-Program/en-GB",
       "reason": "no-quotable-line",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -489,7 +489,7 @@
       "url": "https://www.wayup.com/i-Financial-Services-j-Synchrony-Business-Leadership-Program-Sophomore-Externship-Synchrony-Bank-374799621242493/",
       "reason": "no-quotable-line",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -501,7 +501,7 @@
       "url": "https://data-science.llnl.gov/dssi/apply",
       "reason": "no-quotable-line",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -561,7 +561,7 @@
       "url": "https://leerink.wd5.myworkdayjobs.com/en-US/leerinkpartners/job/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program_R00670",
       "reason": "page-load-failed",
       "first_seen": "2026-09-28",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -585,7 +585,7 @@
       "url": "https://www.synchronyuniversity.com/programs",
       "reason": "page-load-failed",
       "first_seen": "2026-09-28",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -669,7 +669,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -717,7 +717,7 @@
       "url": "https://www.morganstanley.com/people-opportunities/students-graduates/morgan-stanley-richard-b-fisher-scholarship-program",
       "reason": "page-load-failed",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -729,7 +729,7 @@
       "url": "https://www.pjtpartners.com/careers/students",
       "reason": "no-quotable-line",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -749,11 +749,11 @@
       "firm_id": "raymond-james",
       "program_id": "raymond-james-sophomore-opportunities-2027",
       "track": "IB",
-      "title": "Sophomore Opportunities page exists per search index but could not be fetched directly; only quotable eligibility text found was from a flier marked 2023 ('graduate between December 2026 and June 2027'), which is stale/a prior cycle, not confirmed current -- 2026-11-02: no change -- a 3rd-party guide projects IB Insights Bootcamp applications opening with an ~October 2026 deadline (unconfirmed); no official 2027-cycle posting found. Contact CampusEngagement@RaymondJames.com available if direct inquiry needed. -- 2026-11-09: no change -- no official 2027-cycle posting found; nothing beyond the already-known stale 2025-cycle (3.5 GPA) text.",
+      "title": "Sophomore Opportunities page exists per search index but could not be fetched directly; only quotable eligibility text found was from a flier marked 2023 ('graduate between December 2026 and June 2027'), which is stale/a prior cycle, not confirmed current -- 2026-11-02: no change -- a 3rd-party guide projects IB Insights Bootcamp applications opening with an ~October 2026 deadline (unconfirmed); no official 2027-cycle posting found. Contact CampusEngagement@RaymondJames.com available if direct inquiry needed. -- 2026-11-09: no change -- no official 2027-cycle posting found; nothing beyond the already-known stale 2025-cycle (3.5 GPA) text. -- 2026-11-30: CONFLICTING signals across two research passes today -- one found quote 'graduation must fall between December 2027 and June 2028' (wrong cycle, Class 2028) for the Sophomore Showcase/IB Insights Bootcamp; another found a claim the same bootcamp's grad window is Dec2028-June2029 (matches us). Neither independently confirmed on raymondjames.com; flagging the direct contradiction for human review.",
       "url": "https://www.raymondjames.com/careers/students-and-recent-grads/sophomore-opportunities",
       "reason": "eligibility-unreadable",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -777,7 +777,7 @@
       "url": "https://www.themuse.com/jobs/tdbank/2026-invest-in-success-program-new-york",
       "reason": "no-quotable-line",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -789,7 +789,7 @@
       "url": "https://www.hsbc.com/careers/students-and-graduates",
       "reason": "title-body-mismatch",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -849,7 +849,7 @@
       "url": "https://careers.pypl.com/university-hiring/intern-hub/",
       "reason": "page-load-failed",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -921,7 +921,7 @@
       "url": "https://data-science.llnl.gov/dssi/apply",
       "reason": "no-quotable-line",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -957,7 +957,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10552937",
       "reason": "title-body-mismatch",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -969,7 +969,7 @@
       "url": "https://www.google.com/about/careers/applications/students",
       "reason": "title-body-mismatch",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1017,7 +1017,7 @@
       "url": "https://www.superdayai.com/blog/evercore-summer-analyst-2028-timeline",
       "reason": "no-quotable-line",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1065,7 +1065,7 @@
       "url": "https://www.adventiscg.com/class-of-2029-recruiting-timeline",
       "reason": "page-load-failed",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1089,7 +1089,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1097,11 +1097,11 @@
       "firm_id": "standard-chartered",
       "program_id": "standard-chartered-insight-programme-2027",
       "track": "IB",
-      "title": "US 2027 Spring Insight Programme (sophomores) -- unconfirmed open/close dates (Extern: closes Nov 15 2026 vs a conflicting Dec 31 2026 end-date elsewhere in the same guide) -- 2026-11-09: could not independently reconfirm the 'posted Oct16/closes Nov15' claim this round; sc.com still ENOTFOUND. -- 2026-11-18: third-party guide claims posted Oct16/closed Nov15 2026 (Feb1-3 2027 session), conflicting grad-window signal (Dec2027-June2028) from a different year's listing; sc.com still unreachable. -- 2026-11-23: New unconfirmed 3rd-party claim: the NY sophomore Spring Insight round's application deadline (Nov 15 2026) may have already passed -- not confirmed on sc.com itself (still unreachable), so not set to CLOSED.",
+      "title": "US 2027 Spring Insight Programme (sophomores) -- unconfirmed open/close dates (Extern: closes Nov 15 2026 vs a conflicting Dec 31 2026 end-date elsewhere in the same guide) -- 2026-11-09: could not independently reconfirm the 'posted Oct16/closes Nov15' claim this round; sc.com still ENOTFOUND. -- 2026-11-18: third-party guide claims posted Oct16/closed Nov15 2026 (Feb1-3 2027 session), conflicting grad-window signal (Dec2027-June2028) from a different year's listing; sc.com still unreachable. -- 2026-11-23: New unconfirmed 3rd-party claim: the NY sophomore Spring Insight round's application deadline (Nov 15 2026) may have already passed -- not confirmed on sc.com itself (still unreachable), so not set to CLOSED. -- 2026-11-30: clarified conflict -- a Cornell-described NY 'Sophomore Insight Program' cites Dec2027-June2028 eligibility (wrong cycle, Class 2028); a separate UK 'Insight Programme' (dates 6-8 April 2027) describes 1st/2nd-year students without a stated grad-year cutoff. Region and cycle both unresolved for our Class of 2029.",
       "url": "https://www.sc.com/en/global-careers/early-careers/our-programmes/insight-programme/",
       "reason": "page-load-failed",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1161,7 +1161,7 @@
       "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15270/global-investment-banking-summer-analyst-program-2028-energy-houston-texas-united-states",
       "reason": "page-load-failed",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1197,7 +1197,7 @@
       "url": "https://jobs.anitab.org/companies/paypal/jobs/99026115-data-scientist-intern-summer-2027",
       "reason": "no-quotable-line",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1217,11 +1217,11 @@
       "firm_id": "ducera-partners",
       "program_id": null,
       "track": "IB",
-      "title": "2028 Investment Banking Summer Analyst (NY/LA/SF) -- new firm, not previously tracked. Found via 2026-11-09 IB surprise sweep: live-looking Greenhouse posting, NY posting dated ~Oct 28 2026. Third-party aggregator claims grad window Dec2028-June2029 (would match our Class of 2029) but this is not a verbatim quote; job-boards.greenhouse.io ENOTFOUND this session, no primary-page read obtained. -- 2026-11-27: WebSearch (Extern) reconfirms three 2028 IB SA reqs (NY/LA/SF) posted ~Oct 28 2026; no new eligibility text, job-boards.greenhouse.io still unreachable this session.",
+      "title": "2028 Investment Banking Summer Analyst (NY/LA/SF) -- new firm, not previously tracked. Found via 2026-11-09 IB surprise sweep: live-looking Greenhouse posting, NY posting dated ~Oct 28 2026. Third-party aggregator claims grad window Dec2028-June2029 (would match our Class of 2029) but this is not a verbatim quote; job-boards.greenhouse.io ENOTFOUND this session, no primary-page read obtained. -- 2026-11-27: WebSearch (Extern) reconfirms three 2028 IB SA reqs (NY/LA/SF) posted ~Oct 28 2026; no new eligibility text, job-boards.greenhouse.io still unreachable this session. -- 2026-11-30: conflicting signal -- Extern still claims a Class-2029-matching grad window, but the actual live Greenhouse links found today are titled '2027 Investment Banking Summer Analyst' (wrong cycle, Class 2028). Unresolved conflict between title and third-party eligibility claim; job-boards.greenhouse.io still unreachable this session.",
       "url": "https://job-boards.greenhouse.io/ducerapartnerscampus/jobs/7566084003",
       "reason": "page-load-failed",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1330,7 +1330,7 @@
       "url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/451-2028-Summer-Analyst-Investment-Banking-Houston/en-GB",
       "reason": "page-load-failed",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1463,7 +1463,7 @@
       "url": "https://www.brightnetwork.co.uk/graduate-jobs/jp-morgan/2027-spring-insights-engineer-innovate-at-jpmorganchase-glasgow",
       "reason": "title-body-mismatch",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1487,7 +1487,7 @@
       "url": "https://www.brightnetwork.co.uk/graduate-jobs/ubs/ubs-tomorrows-talent-spring-insight-program-2027",
       "reason": "no-quotable-line",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1511,7 +1511,7 @@
       "url": "https://careers-peraton.icims.com/jobs/170320/summer-2027-data-science-intern/job",
       "reason": "page-load-failed",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-11-30",
       "resolved": false
     },
     {
@@ -1559,7 +1559,67 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
+      "resolved": false
+    },
+    {
+      "id": "apple-2027-cf-internship-title-body-mismatch-2026-11-30",
+      "firm_id": "apple",
+      "program_id": "apple-2027-cf-internship",
+      "track": "CF",
+      "title": "Launch@Apple Finance Development Experience -- a themuse.com mirror found today quotes a grad window ('graduating December 2027 or Spring 2028') that conflicts with our on-file, officially-sourced (jobs.apple.com) eligibility quote ('graduating December 2028 or Spring 2029'). Program currently remains status=open based on the stronger official source; this conflict needs human review before the next run touches this record.",
+      "url": "https://www.themuse.com/jobs/apple/launchapple-finance-development-experience-2027-opportunities",
+      "reason": "title-body-mismatch",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "resolved": false
+    },
+    {
+      "id": "lazard-sophomore-diversity-2027-eligibility-unreadable-2026-11-30",
+      "firm_id": "lazard",
+      "program_id": "lazard-sophomore-diversity-2027",
+      "track": "IB",
+      "title": "Sophomore Women's Leadership Day -- only a 2025-dated page found (lazard.com/careers/events/2025-sophomore-womens-leadership-day) with quote 'Sophomore students from underrepresented groups with strong academics and a genuine interest in advisory investment banking'; no newer (2026/2027) edition confirmed live, lazard.com itself unreachable this session to check current page.",
+      "url": "https://lazard.com/careers/events/2025-sophomore-womens-leadership-day",
+      "reason": "eligibility-unreadable",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "resolved": false
+    },
+    {
+      "id": "visa-2027-cf-internship-controllership-eligibility-unreadable-2026-11-30",
+      "firm_id": "visa",
+      "program_id": "visa-2027-cf-internship",
+      "track": "CF",
+      "title": "Finance Intern, Controllership (undergrad degrees) -- a distinct posting from the already-resolved REF088568W req. Reportedly targets rising juniors/seniors (would include this student) but the 2027-cycle tag and verbatim eligibility text are unconfirmed; smartrecruiters.com page not independently fetched this session.",
+      "url": "https://www.smartrecruiters.com/Visa/743999696670510-finance-intern-controllership-undergrad-degrees",
+      "reason": "eligibility-unreadable",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "resolved": false
+    },
+    {
+      "id": "smbc-explore-2027-eligibility-unreadable-2026-11-30",
+      "firm_id": "smbc-group",
+      "program_id": "smbc-explore-2027",
+      "track": "IB",
+      "title": "SMBC Explore (Sophomore Program) -- newly discovered, third-party (university career-center) sourced only. 2026 instance (held 2026-09-04, already past) reportedly targeted grads 'December 2028 and May 2029' (would match our Class of 2029) but this is unconfirmed verbatim on smbcgroup.com, which was unreachable this session. Needs independent verification before treating as a confirmed recurring pipeline.",
+      "url": "https://cdo.pomona.edu/events/2026/09/04/register-here-2026-smbc-explore-for-college-sophomores/",
+      "reason": "eligibility-unreadable",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "resolved": false
+    },
+    {
+      "id": "de-shaw-research-2027-ds-internship-no-quotable-line-2026-11-30",
+      "firm_id": "de-shaw-research",
+      "program_id": "de-shaw-research-2027-ds-internship",
+      "track": "DS",
+      "title": "D. E. Shaw Research Summer Internship Program -- newly discovered firm/program, distinct from D. E. Shaw & Co. (the quant hedge fund). Live page invites 'summer 2027 internship program' applications from students in technical fields including machine learning, but no class-year/sophomore eligibility line found; page not independently fully fetched this session.",
+      "url": "https://www.deshawresearch.com/joining_summer-internships.html",
+      "reason": "no-quotable-line",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "resolved": false
     }
   ]

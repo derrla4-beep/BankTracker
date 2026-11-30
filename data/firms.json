@@ -909,7 +909,7 @@
       "sweep_cadence": "every_run",
       "careers_url": "https://www.anthropic.com/careers",
       "insight_programs_url": null,
-      "notes": "No internship program as of 2026-08-13 \u2014 careers FAQ states \"We don't currently offer internships.\" Watched so the tracker catches the change if that reverses."
+      "notes": "No internship program as of 2026-08-13 — careers FAQ states \"We don't currently offer internships.\" Watched so the tracker catches the change if that reverses."
     },
     {
       "id": "imc-trading",
@@ -953,7 +953,7 @@
       "tier": null,
       "careers_url": "https://www.fticonsulting.com/careers/students",
       "insight_programs_url": null,
-      "notes": "Global expert/advisory firm; found via 2026-09-02 CF/DS surprise sweep with a live '2027 Intern \u2013 Corporate Finance' posting (grad window December 2027\u2013September 2028 \u2014 Class of 2028, not our Class of 2029 cycle). Flagged as an open question for triage rather than discarded.",
+      "notes": "Global expert/advisory firm; found via 2026-09-02 CF/DS surprise sweep with a live '2027 Intern – Corporate Finance' posting (grad window December 2027–September 2028 — Class of 2028, not our Class of 2029 cycle). Flagged as an open question for triage rather than discarded.",
       "tracks": [
         "CF"
       ],
@@ -1234,6 +1234,30 @@
         "DS"
       ],
       "sweep_cadence": "weekly"
+    },
+    {
+      "id": "smbc-group",
+      "name": "SMBC Group (Sumitomo Mitsui Banking Corporation)",
+      "tracks": [
+        "IB"
+      ],
+      "tier": "MM",
+      "sweep_cadence": null,
+      "careers_url": "https://www.smbcgroup.com/",
+      "insight_programs_url": null,
+      "notes": "Discovered 2026-11-30 via Monday hunt-new-programs sweep. Runs sophomore pipeline events ('SMBC Launch' and 'SMBC Explore'); not independently verified on SMBC's own domain this session (only via university career-center mirrors). Careers URL is the firm's root domain only -- a specific students/careers subpage was not confirmed reachable."
+    },
+    {
+      "id": "de-shaw-research",
+      "name": "D. E. Shaw Research",
+      "tracks": [
+        "DS"
+      ],
+      "tier": null,
+      "sweep_cadence": "weekly",
+      "careers_url": "https://www.deshawresearch.com/joining_summer-internships.html",
+      "insight_programs_url": null,
+      "notes": "Discovered 2026-11-30 via surprise sweep. Distinct entity from 'de-shaw' (D. E. Shaw & Co., the quantitative hedge fund) -- D. E. Shaw Research is the separate computational biochemistry research lab founded by the same person. Do not merge with the existing de-shaw firm row."
     }
   ]
 }
