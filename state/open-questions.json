@@ -1657,6 +1657,114 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "resolved": false
+    },
+    {
+      "id": "jp-morgan-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "jp-morgan",
+      "program_id": "jp-morgan-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "barclays-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "barclays",
+      "program_id": "barclays-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "deutsche-bank-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "deutsche-bank",
+      "program_id": "deutsche-bank-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "perella-weinberg-partners-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "perella-weinberg-partners",
+      "program_id": "perella-weinberg-partners-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "jefferies-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "jefferies",
+      "program_id": "jefferies-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "william-blair-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "william-blair",
+      "program_id": "william-blair-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "raymond-james-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "raymond-james",
+      "program_id": "raymond-james-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "santander-cib-2028-sa-ib-prediction-overdue-2026-12-02",
+      "firm_id": "santander-cib",
+      "program_id": "santander-cib-2028-sa-ib",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
+    },
+    {
+      "id": "standard-chartered-insight-programme-2027-prediction-overdue-2026-12-02",
+      "firm_id": "standard-chartered",
+      "program_id": "standard-chartered-insight-programme-2027",
+      "track": "IB",
+      "title": null,
+      "url": null,
+      "reason": "prediction-overdue",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "resolved": false
     }
   ]
 }
