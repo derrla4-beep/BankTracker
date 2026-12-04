@@ -909,7 +909,7 @@
       "sweep_cadence": "every_run",
       "careers_url": "https://www.anthropic.com/careers",
       "insight_programs_url": null,
-      "notes": "No internship program as of 2026-08-13 — careers FAQ states \"We don't currently offer internships.\" Watched so the tracker catches the change if that reverses."
+      "notes": "No internship program as of 2026-08-13 \u2014 careers FAQ states \"We don't currently offer internships.\" Watched so the tracker catches the change if that reverses."
     },
     {
       "id": "imc-trading",
@@ -953,7 +953,7 @@
       "tier": null,
       "careers_url": "https://www.fticonsulting.com/careers/students",
       "insight_programs_url": null,
-      "notes": "Global expert/advisory firm; found via 2026-09-02 CF/DS surprise sweep with a live '2027 Intern – Corporate Finance' posting (grad window December 2027–September 2028 — Class of 2028, not our Class of 2029 cycle). Flagged as an open question for triage rather than discarded.",
+      "notes": "Global expert/advisory firm; found via 2026-09-02 CF/DS surprise sweep with a live '2027 Intern \u2013 Corporate Finance' posting (grad window December 2027\u2013September 2028 \u2014 Class of 2028, not our Class of 2029 cycle). Flagged as an open question for triage rather than discarded.",
       "tracks": [
         "CF"
       ],
@@ -1282,6 +1282,30 @@
       "careers_url": "https://www.vanguardjobs.com/students",
       "insight_programs_url": null,
       "notes": "Asset manager, not previously tracked. Discovered 2026-12-02 via Wednesday CF surprise sweep: runs a 'College to Corporate' (C2C) internship program with a Corporate Finance track (FP&A, Internal Audit, Fund Analysis & Operations); one posting's ideal-candidate language says 'graduating college senior or early career professional', suggesting sophomores may not be the target. Not independently verified on vanguardjobs.com this session (ENOTFOUND)."
+    },
+    {
+      "id": "us-dept-of-energy-suli",
+      "name": "U.S. Department of Energy -- Science Undergraduate Laboratory Internships (SULI)",
+      "tracks": [
+        "DS"
+      ],
+      "tier": null,
+      "sweep_cadence": "weekly",
+      "careers_url": "https://www.energy.gov/science/articles/discover-science-applications-open-summer-2027-undergraduate-internships",
+      "insight_programs_url": null,
+      "notes": "Federal research-lab internship program (not a single commercial firm); found via 2026-12-04 Friday DS surprise sweep. Page (per third-party WebSearch synthesis, site itself not independently fetched this session) says 'now accepting applications for the Summer 2027 term' as of Oct 14, 2026. No sophomore-specific eligibility/class-year text obtained -- flagged as an open question for triage rather than discarded."
+    },
+    {
+      "id": "uvm-socks",
+      "name": "University of Vermont SOCKS Program",
+      "tracks": [
+        "DS"
+      ],
+      "tier": null,
+      "sweep_cadence": "weekly",
+      "careers_url": "https://www.uvm.edu/socks/socks/node/65",
+      "insight_programs_url": null,
+      "notes": "Small NSF-funded summer research-internship program at UVM, not previously tracked. Found via 2026-12-04 Friday DS surprise sweep. Eligibility line found: 'Students graduating prior to the start of the internship (May 2027) are not eligible' -- does not exclude a sophomore but does not positively confirm sophomore eligibility either; no class-year/sophomore language obtained. Flagged as an open question for triage rather than discarded."
     }
   ]
 }
