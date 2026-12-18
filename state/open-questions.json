@@ -1499,8 +1499,8 @@
       "url": "https://group.bnpparibas/en/careers/job-offer/open-sophomore-opportunity-summit-1",
       "reason": "page-load-failed",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-14",
-      "resolved": false
+      "last_seen": "2026-12-18",
+      "resolved": true
     },
     {
       "id": "peraton-ds-internship-page-load-failed-2026-11-25",
@@ -1787,7 +1787,7 @@
       "url": "https://www.energy.gov/science/articles/discover-science-applications-open-summer-2027-undergraduate-internships",
       "reason": "eligibility-unreadable",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-18",
       "resolved": false
     },
     {
@@ -1799,7 +1799,7 @@
       "url": "https://www.uvm.edu/socks/socks/node/65",
       "reason": "no-quotable-line",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-18",
       "resolved": false
     },
     {
