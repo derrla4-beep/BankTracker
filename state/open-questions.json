@@ -125,11 +125,11 @@
       "firm_id": "exxonmobil",
       "program_id": "exxonmobil-2027-cf-internship",
       "track": "CF",
-      "title": "Business & Commercial Students Seeking Internship Opportunities (ExxonMobil) -- 2026-10-12: the rolling 'Business and Commercial Students' posting now shows a closed Aug 5-26 2026 recruitment window (labeled ambiguously as '2026 intern opportunities'); no distinct Summer-2027 posting with eligibility text found. -- 2026-10-16: still no distinct Summer-2027 US CF posting found. -- 2026-10-21: still no distinct Summer-2027 US CF posting found; only a closed UK placement located. -- 2026-11-09: still no distinct Summer-2027 US CF posting found. -- 2026-11-18: still no distinct 'Corporate Finance'-titled Summer-2027 posting found; corporate.exxonmobil.com still unreachable. -- 2026-12-02: corporate.exxonmobil.com still unreachable (ENOTFOUND); third-party guide still describes the Business & Commercial posting (dated Sep 30 2026) as the closest match, no verbatim quote.",
+      "title": "Business & Commercial Students Seeking Internship Opportunities (ExxonMobil) -- 2026-10-12: the rolling 'Business and Commercial Students' posting now shows a closed Aug 5-26 2026 recruitment window (labeled ambiguously as '2026 intern opportunities'); no distinct Summer-2027 posting with eligibility text found. -- 2026-10-16: still no distinct Summer-2027 US CF posting found. -- 2026-10-21: still no distinct Summer-2027 US CF posting found; only a closed UK placement located. -- 2026-11-09: still no distinct Summer-2027 US CF posting found. -- 2026-11-18: still no distinct 'Corporate Finance'-titled Summer-2027 posting found; corporate.exxonmobil.com still unreachable. -- 2026-12-02: corporate.exxonmobil.com still unreachable (ENOTFOUND); third-party guide still describes the Business & Commercial posting (dated Sep 30 2026) as the closest match, no verbatim quote. -- 2026-12-23: WebSearch found a specific job page (\"Spring/Business & Commercial Students Seeking Internship Opportunities\", TX-77389, https://jobs.exxonmobil.com/job/Spring-Business-%26-Commercial-Students-Seeking-Internship-Opportunities-TX-77389/1415260100/) listing Finance among eligible fields, but it only says \"current undergraduate and graduate students\" -- still no class-year/grad-date line to confirm 2029 fit.",
       "url": "https://corporate.exxonmobil.com/careers/internship-opportunities",
       "reason": "no-quotable-line",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -309,7 +309,7 @@
       "url": "https://www.rbccm.com/en/careers/discoveryprograms",
       "reason": "title-body-mismatch",
       "first_seen": "2026-08-28",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -417,7 +417,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-09-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -669,7 +669,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -681,7 +681,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -957,7 +957,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10552937",
       "reason": "title-body-mismatch",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1025,11 +1025,11 @@
       "firm_id": "piper-sandler",
       "program_id": "piper-sandler-2028-sa-ib",
       "track": "IB",
-      "title": "NEW specific requisition found distinct from the generic program row: '2028 Campus Recruiting - Investment Banking Summer Analyst - Energy, Power & Infrastructure' (Houston, TX, req R-100745). Two independent mirrors (WayUp repost + Google's own indexed snippet of the Workday URL) give an IDENTICAL quote: 'Anticipated graduation date from an undergraduate institution of December 2028 or May/June 2029' -- matches our Class of 2029 exactly. A third-party tracker (the-trackr, unreachable to confirm) claims the window is open 15 Oct-6 Nov 2026 (~11 days left). pipersandler.wd501.myworkdayjobs.com DNS-blocked on every direct attempt this session. Strongest unconfirmed IB lead found this run -- flagging urgently given the imminent deadline, but not promoted without a primary-source read. -- 2026-11-06: today (Nov 6) is the claimed close of the third-party-reported 15 Oct-6 Nov window; still unconfirmed, pipersandler.wd501.myworkdayjobs.com still ENOTFOUND. No primary-source read obtained before the claimed deadline. -- 2026-11-09: third-party (the-trackr) claimed window closed Nov6 2026 (3 days ago); still unconfirmed, pipersandler.wd501.myworkdayjobs.com still ENOTFOUND. No primary-source read obtained either before or after the claimed close. -- 2026-12-02: no change; Piper Sandler's London early-careers page says 2027-cycle positions are filled, no 2028 posting found this round.",
+      "title": "NEW specific requisition found distinct from the generic program row: '2028 Campus Recruiting - Investment Banking Summer Analyst - Energy, Power & Infrastructure' (Houston, TX, req R-100745). Two independent mirrors (WayUp repost + Google's own indexed snippet of the Workday URL) give an IDENTICAL quote: 'Anticipated graduation date from an undergraduate institution of December 2028 or May/June 2029' -- matches our Class of 2029 exactly. A third-party tracker (the-trackr, unreachable to confirm) claims the window is open 15 Oct-6 Nov 2026 (~11 days left). pipersandler.wd501.myworkdayjobs.com DNS-blocked on every direct attempt this session. Strongest unconfirmed IB lead found this run -- flagging urgently given the imminent deadline, but not promoted without a primary-source read. -- 2026-11-06: today (Nov 6) is the claimed close of the third-party-reported 15 Oct-6 Nov window; still unconfirmed, pipersandler.wd501.myworkdayjobs.com still ENOTFOUND. No primary-source read obtained before the claimed deadline. -- 2026-11-09: third-party (the-trackr) claimed window closed Nov6 2026 (3 days ago); still unconfirmed, pipersandler.wd501.myworkdayjobs.com still ENOTFOUND. No primary-source read obtained either before or after the claimed close. -- 2026-12-02: no change; Piper Sandler's London early-careers page says 2027-cycle positions are filled, no 2028 posting found this round. -- 2026-12-23: Secondary trackers now claim ~12 US \"2028 Campus Recruiting - Investment Banking Summer Analyst\" postings opened Dec 1, 2026, secondhand-described as covering \"graduating December 2028 or May/June 2029\" -- still no verbatim quote from Piper Sandler's own posting (pipersandler.com/Workday unreachable this session).",
       "url": "https://pipersandler.wd501.myworkdayjobs.com/piper_sandler_careers/job/Houston-4-TX-Main-Street/XMLNAME-2028-Campus-Recruiting---Investment-Banking-Summer-Analyst---Energy--Power---Infrastructure_R-100745",
       "reason": "page-load-failed",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1065,7 +1065,7 @@
       "url": "https://www.adventiscg.com/class-of-2029-recruiting-timeline",
       "reason": "page-load-failed",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1101,7 +1101,7 @@
       "url": "https://www.sc.com/en/global-careers/early-careers/our-programmes/insight-programme/",
       "reason": "page-load-failed",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1157,12 +1157,12 @@
       "firm_id": "bank-of-america",
       "program_id": "bank-of-america-2028-sa-ib",
       "track": "IB",
-      "title": "URGENT: Global Investment Banking Summer Analyst Program 2028 -- Energy, Houston, TX (NET group) -- apply by Nov 12, 2026 (3 days away at time of finding). WebFetch ENOTFOUND on careers.bankofamerica.com; WebSearch snippets cut off before any grad-year/class-year line -- no quotable eligibility text obtained. Left unpromoted per the page-won't-load rule despite the imminent deadline. -- 2026-11-23: New posting found: 'Global Investment Banking Summer Analyst Program 2028 (Energy, Houston, TX)' at https://careers.bankofamerica.com/en-us/students/job-detail/15270/global-investment-banking-summer-analyst-program-2028-energy-houston-texas-united-states -- deadline 'Apply by Nov 12, 2026' already passed as of this check; a London 2028 'register your interest' page also exists. No eligibility quote obtained (page unreachable). -- 2026-12-02: the Nov 12 2026 deadline has now passed (20 days ago); likely closed. careers.bankofamerica.com still ENOTFOUND.",
+      "title": "URGENT: Global Investment Banking Summer Analyst Program 2028 -- Energy, Houston, TX (NET group) -- apply by Nov 12, 2026 (3 days away at time of finding). WebFetch ENOTFOUND on careers.bankofamerica.com; WebSearch snippets cut off before any grad-year/class-year line -- no quotable eligibility text obtained. Left unpromoted per the page-won't-load rule despite the imminent deadline. -- 2026-11-23: New posting found: 'Global Investment Banking Summer Analyst Program 2028 (Energy, Houston, TX)' at https://careers.bankofamerica.com/en-us/students/job-detail/15270/global-investment-banking-summer-analyst-program-2028-energy-houston-texas-united-states -- deadline 'Apply by Nov 12, 2026' already passed as of this check; a London 2028 'register your interest' page also exists. No eligibility quote obtained (page unreachable). -- 2026-12-02: the Nov 12 2026 deadline has now passed (20 days ago); likely closed. careers.bankofamerica.com still ENOTFOUND. -- 2026-12-23 RESOLVED: Direct fetch succeeded; verbatim eligibility obtained (\"graduation time frame between November 2028 and August 2029\" -- matches Class of 2029), but this req's own deadline (Nov 12, 2026) has already passed. No NYC/generalist req found for the still-predicted Jan 2027 cycle. See program notes for the full quote.",
       "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15270/global-investment-banking-summer-analyst-program-2028-energy-houston-texas-united-states",
       "reason": "page-load-failed",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-21",
-      "resolved": false
+      "last_seen": "2026-12-23",
+      "resolved": true
     },
     {
       "id": "johnson-and-johnson-2027-cf-internship-page-load-failed-2026-11-09",
@@ -1379,7 +1379,7 @@
       "url": "https://www.adventiscg.com/recruiting-updates/november-10-recruiting-update-14-firms-posted-21-new-applications",
       "reason": "title-body-mismatch",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1663,11 +1663,11 @@
       "firm_id": "jp-morgan",
       "program_id": "jp-morgan-2028-sa-ib",
       "track": "IB",
-      "title": null,
+      "title": " -- 2026-12-23: A third-party blog reports J.P. Morgan posted a \"2028 Global Investment Banking Summer Analyst\" requisition only in Los Angeles on Dec 1, 2026, which closed Dec 6, 2026 (already past); no New York/generalist posting found for this cycle; no verbatim eligibility quote obtained (careers.jpmorgan.com/oraclecloud.com unreachable this session).",
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1687,11 +1687,11 @@
       "firm_id": "deutsche-bank",
       "program_id": "deutsche-bank-2028-sa-ib",
       "track": "IB",
-      "title": null,
+      "title": " -- 2026-12-23: Conflicting secondary signals persist -- one guide claims DB posted five US \"2028\" internship postings around Dec 1, 2026 (NY IBC/Capital Markets, deadlines Dec 21/28, aimed at Dec2028-July2029 grads), another claims DB's live rows as of Dec 6 were still labeled \"2027 Summer Internship\" (Class of 2028). careers.db.com still unreachable; no verbatim quote obtained either way.",
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1703,7 +1703,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1715,7 +1715,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1727,7 +1727,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1735,11 +1735,11 @@
       "firm_id": "raymond-james",
       "program_id": "raymond-james-2028-sa-ib",
       "track": "IB",
-      "title": null,
+      "title": " -- 2026-12-23: Secondary source reports a sophomore-targeted \"Investment Banking Sophomore Bootcamp\" feeding the 2028 SA program (posted ~Oct 5, 2026, claimed Dec2028-June2029 eligibility) as already closed; not independently confirmed on raymondjames.com (unreachable this session), so not treated as a settled closure.",
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1763,7 +1763,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1811,7 +1811,7 @@
       "url": "https://freefellow.org/jobs/j/06c5c1ca-f0cd-4cbd-8f0d-1b728439c23d/2028-investment-banking-summer-analyst-financial-sponsors-group-c0623e2f2a8c48598b3d4c8486220564",
       "reason": "no-quotable-line",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1831,11 +1831,11 @@
       "firm_id": "stifel",
       "program_id": "stifel-2028-sa-ib",
       "track": "IB",
-      "title": "2028 Investment Banking Summer Analyst (Stifel/KBW/Eaton Partners)",
+      "title": "2028 Investment Banking Summer Analyst (Stifel/KBW/Eaton Partners) -- 2026-12-23: Tracker (superdayai) now states the ~14 US \"2028\" IB SA postings (Stifel/KBW/Eaton Partners, opened Nov 30 2026) close Dec 27, 2026 -- imminent -- secondhand eligibility \"December 2028 and May 2029\" still not independently quoted from Stifel's own page (unreachable this session).",
       "url": "https://www.superdayai.com/blog/stifel-summer-analyst-2028-timeline",
       "reason": "no-quotable-line",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1847,7 +1847,7 @@
       "url": "https://www.superdayai.com/blog/guggenheim-summer-analyst-2028-timeline",
       "reason": "no-quotable-line",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1871,7 +1871,7 @@
       "url": null,
       "reason": "prediction-overdue",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1883,7 +1883,7 @@
       "url": "https://higherin.com/jobs/46006/bank-of-america/register-your-interest-global-investment-banking-summer-analyst-2028-london",
       "reason": "no-quotable-line",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1907,7 +1907,7 @@
       "url": "https://www.superdayai.com/blog/guggenheim-summer-analyst-2028-timeline",
       "reason": "title-body-mismatch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "resolved": false
     },
     {
@@ -1920,6 +1920,66 @@
       "reason": "no-quotable-line",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
+      "resolved": false
+    },
+    {
+      "id": "jefferies-diversity-symposium-2027-eligibility-unreadable-2026-12-23",
+      "firm_id": "jefferies",
+      "program_id": "jefferies-diversity-symposium-2027",
+      "track": "IB",
+      "title": "A Handshake listing titled \"Class of 2027: Jefferies Investment Banking Diversity Symposium\" exists but requires login, so its eligibility/class-year text could not be read or quoted. Note: the program's predicted_open (2026-12-22) has just passed; this Handshake listing may or may not be the live 2027-cycle posting.",
+      "url": "https://www.jefferies.com/careers/apply-now/",
+      "reason": "eligibility-unreadable",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "resolved": false
+    },
+    {
+      "id": "piper-sandler-career-exploration-2027-title-body-mismatch-2026-12-23",
+      "firm_id": "piper-sandler",
+      "program_id": "piper-sandler-career-exploration-2027",
+      "track": "IB",
+      "title": "Third-party listings disagree on class year for what appears to be the same Career Exploration Program event -- one school's event page cites \"class of 2027\", a job board cites \"class of 2028\" for what seems to be the next cycle -- no single reliable eligibility line found (pipersandler.com unreachable this session).",
+      "url": "https://www.pipersandler.com/careers/students",
+      "reason": "title-body-mismatch",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "resolved": false
+    },
+    {
+      "id": "houlihan-lokey-2028-sa-ib-unverified-seen-posted-2026-12-23",
+      "firm_id": "houlihan-lokey",
+      "program_id": "houlihan-lokey-2028-sa-ib",
+      "track": "IB",
+      "title": "Program is tracked as status \"open\" with a verified Class-of-2029 eligibility quote on file, but multiple third-party trackers (Superday AI, Extern) now report the application window closed around Dec 17-19, 2026 (already past). hl.com was unreachable this session (DNS-blocked), so this could not be confirmed directly -- not flipping status to closed on secondhand info alone; needs a direct check.",
+      "url": "https://careerservices.fas.harvard.edu/jobs/houlihan-lokey-2028-summer-financial-analyst-class-of-2029-equity-priva/",
+      "reason": "unverified-seen-posted",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "resolved": false
+    },
+    {
+      "id": "google-2027-cf-internship-no-quotable-line-2026-12-23",
+      "firm_id": "google",
+      "program_id": "google-2027-cf-internship",
+      "track": "CF",
+      "title": "Live posting \"Business Undergraduate Intern, Summer 2027\" (Finance-eligible). Minimum qualification has no year restriction; preferred qualification (\"penultimate academic year\") is ambiguous/typically junior-year language -- no clean quote ties it to a 2029 grad specifically.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/100460871561421510-business-undergraduate-intern-summer-2027",
+      "reason": "no-quotable-line",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "resolved": false
+    },
+    {
+      "id": "amazon-2027-ds-internship-no-quotable-line-2026-12-23",
+      "firm_id": "amazon",
+      "program_id": "amazon-2027-ds-internship",
+      "track": "DS",
+      "title": "\"2027 Frontier AI & Robotics Internship (Undergraduate)\" posting's basic qualifications (as surfaced) state only \"Enrolled in a Bachelor's degree or above\" with no grad-year/class-standing language. Third-party aggregators disagree (one lists \"Class of 2029\" eligible, another lists Winter2027/Spring-Summer2028 grads only) -- no reliable quote confirms or excludes 2029.",
+      "url": "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
+      "reason": "no-quotable-line",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "resolved": false
     }
   ]
